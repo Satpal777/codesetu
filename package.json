@@ -12,12 +12,22 @@
     "postinstall": "node scripts/sync-env.js || exit 0"
   },
   "devDependencies": {
-    "prettier": "^3.7.4",
-    "turbo": "^2.9.18",
-    "typescript": "5.9.2"
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.17",
+    "typescript": "5.9.3"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
     "node": ">=18"
+  },
+  "pnpm": {
+    "overrides": {
+      "esbuild@<=0.24.2": "^0.28.2",
+      "@opentelemetry/core@<2.12.0": "^2.12.2",
+      "@opentelemetry/instrumentation-http@<0.300.0": "^0.303.0",
+      "@opentelemetry/propagator-jaeger@<2.12.0": "^2.12.0",
+      "protobufjs@<8.8.1": "^8.8.1",
+      "tar@<8.2.2": "^8.2.2"
+    }
   }
 }
