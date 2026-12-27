@@ -18,7 +18,7 @@
     "@tsparticles/engine": "^3.9.1",
     "@tsparticles/react": "^3.0.0",
     "@tsparticles/slim": "^3.9.1",
-    "better-auth": "^1.7.16",
+    "better-auth": "^1.7.32",
     "motion": "^12.41.0",
     "next": "16.4.5",
     "react": "^19.2.0",
@@ -32,7 +32,7 @@
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
     "eslint": "^9.39.1",
-    "postcss": "^8.4.38",
+    "postcss": "^8.5.23",
     "tailwindcss": "^4.3.1",
     "typescript": "5.9.2"
   }
