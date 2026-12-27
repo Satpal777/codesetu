@@ -18,9 +18,9 @@
     "@tsparticles/engine": "^3.9.1",
     "@tsparticles/react": "^3.0.0",
     "@tsparticles/slim": "^3.9.1",
-    "better-auth": "^1.1.18",
+    "better-auth": "^1.7.16",
     "motion": "^12.41.0",
-    "next": "16.2.0",
+    "next": "16.4.5",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
